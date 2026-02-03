@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>اتصل بنا</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            direction: rtl;
+        }
+
+        .contact-box {
+            width: 400px;
+            margin: 60px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            margin-top: 10px;
+            display: block;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0b7dda;
+        }
+
+        .company-email {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contact-box">
+    <h2>اتصل بنا</h2>
+
+    <form action="#" method="post">
+        <label>اسم المرسل</label>
+        <input type="text" name="sender_name">
+
+        <label>البريد الإلكتروني</label>
+        <input type="email" name="sender_email">
+
+        <label>الرسالة</label>
+        <textarea name="message" rows="5"></textarea>
+
+        <button type="submit" onclick="playSound()">إرسال</button>
+    </form>
+
+    <div class="company-email">
+        بريد الشركة: ayabk9977@gmail.com
+    </div>
+</div>
+
+<!-- ملف الصوت -->
+<audio id="clickSound">
+    <source src="https://www.soundjay.com/buttons/sounds/button-09.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    function playSound() {
+        document.getElementById("clickSound").play();
+        // لا يوجد أي كود يمنع الإرسال
+    }
+</script>
+
+</body>
+</html>
